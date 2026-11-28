@@ -1,1 +1,14 @@
-# svg
+| Dinosaur | Preview |
+| :--- | :--- |
+| **Ankylosaurus** | ![ankylosaurus](ankylosaurus.svg) |
+| **Brachiosaurus** | ![brachiosaurus](brachiosaurus.svg) |
+| **Carnotaurus** | ![carnotaurus](carnotaurus.svg) |
+| **Dilophosaurus** | ![dilophosaurus](dilophosaurus.svg) |
+| **Pachycephalosaurus** | ![pachycephalosaurus](pachycephalosaurus.svg) |
+| **Parasaurolophus** | ![parasaurolophus](parasaurolophus.svg) |
+| **Spinosaurus** | ![spinosaurus](spinosaurus.svg) |
+| **Stegosaurus** | ![stegosaurus](stegosaurus.svg) |
+| **Therizinosaurus** | ![therizinosaurus](therizinosaurus.svg) |
+| **Triceratops** | ![triceratops](triceratops.svg) |
+| **Tyrannosaurus** | ![tyrannosaurus](tyrannosaurus.svg) |
+| **Velociraptor** | ![velociraptor](velociraptor.svg) |
