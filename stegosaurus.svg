@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Stegosaurus</title>
+  <ellipse cx="200" cy="263" rx="150" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#25776f" d="M142 190C137 220 150 233 147 257H180C180 237 197 213 187 190ZM278 195C276 220 286 235 284 257H314C313 235 320 220 313 195Z"/>
+    <path fill="#c9622b" d="M96 150L100 110L120 103L130 135ZM134 125L142 76L168 74L170 115ZM180 112L200 62L222 68L222 110ZM230 118L258 82L276 98L265 140Z"/>
+    <path fill="#f2913d" d="M62 175L52 142L72 134L92 150ZM82 155L76 108L101 100L120 126ZM112 132L114 74L144 68L156 112ZM156 115L170 52L200 52L208 110ZM208 112L233 68L258 80L252 130ZM254 132L284 106L300 128L286 160Z"/>
+    <path fill="#fff4d6" d="M50 190L22 150L66 183ZM70 193L58 146L88 182ZM48 190L12 214L60 200Z"/>
+    <path fill="#3aa99f" d="M30 185C70 190 90 110 180 105C250 100 290 160 310 185C325 185 340 180 355 185C378 190 380 212 360 218C345 222 325 222 310 218C290 235 240 238 190 232C140 232 100 220 80 205C60 200 45 195 30 185Z"/>
+    <path fill="#3aa99f" d="M110 185C102 218 118 235 115 262H150C150 240 170 215 158 185ZM248 192C246 220 258 240 256 262H288C287 240 296 220 287 192Z"/>
+    <g fill="#25776f" stroke="none">
+      <circle cx="150" cy="145" r="8"/><circle cx="185" cy="135" r="6"/><circle cx="215" cy="155" r="9"/><circle cx="180" cy="180" r="5"/><circle cx="248" cy="165" r="5"/>
+    </g>
+    <circle cx="347" cy="193" r="11" fill="#fff"/>
+    <circle cx="352" cy="188" r="4" fill="#263238" stroke="none"/>
+    <path fill="#f26d8d" d="M356 209C354 230 376 232 374 208Z"/>
+    <path fill="none" d="M376 206C364 212 350 211 340 207"/>
+    <path fill="#fff" d="M158 56L210 56L216 98L193 101L185 78L176 101L152 98Z"/>
+    <path fill="none" stroke="#e5484d" stroke-width="5" d="M162 67H208M168 80h4M198 83h4M184 62h2"/>
+    <path fill="#ffd54a" d="M112 70H134L132 100C132 116 108 122 100 111C96 101 112 98 113 92Z"/>
+    <path fill="none" stroke="#e5484d" stroke-width="5" d="M115 80H131M114 90H131"/>
+    <path fill="#b58be0" d="M244 74H266L268 104C272 110 290 112 284 123C274 134 246 122 246 106Z"/>
+    <path fill="none" stroke="#fff" stroke-width="5" d="M248 84H264M249 95H265"/>
+  </g>
+</svg>

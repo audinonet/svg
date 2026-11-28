@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Ankylosaurus</title>
+  <ellipse cx="200" cy="263" rx="160" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#6f6a32" d="M145 210L142 257H175L180 218ZM275 215L273 257H306L312 208Z"/>
+    <path fill="#fff4d6" d="M313 180L298 148L336 170Z"/>
+    <path fill="#9c9447" d="M55 188C85 182 90 150 170 140C250 132 288 160 302 178C320 164 350 170 366 188C382 205 374 224 350 226C330 228 315 222 300 217C275 238 150 240 110 222C90 208 75 203 55 202Z"/>
+    <ellipse cx="42" cy="195" rx="30" ry="23" fill="#7d6a3c"/>
+    <path fill="none" d="M38 175C48 188 48 204 38 216"/>
+    <g fill="#d8c27a">
+      <path d="M108 172q12-24 28-6zM143 158q14-27 32-5zM184 151q15-28 32-2zM226 153q15-25 30 3zM264 167q14-20 25 6z"/>
+      <path d="M128 193q11-20 25-4zM165 183q13-22 28-3zM207 181q13-21 28 0zM248 188q12-19 25 2z"/>
+    </g>
+    <path fill="#fff4d6" d="M100 203L80 226L118 217ZM135 213L124 238L155 221ZM180 219L174 243L200 222ZM226 218L228 242L246 216ZM268 210L278 232L286 204Z"/>
+    <path fill="#9c9447" d="M112 218L110 262H145L152 224ZM243 222L241 262H275L283 216Z"/>
+    <path fill="#fff4d6" d="M322 209L306 235L342 219Z"/>
+    <path fill="none" stroke-width="4" d="M319 181Q321 210 342 218"/>
+    <circle cx="343" cy="193" r="10" fill="#fff"/>
+    <circle cx="345" cy="189" r="4" fill="#263238" stroke="none"/>
+    <path fill="none" d="M374 211Q366 205 359 211T343 209"/>
+    <circle cx="366" cy="198" r="2" fill="#263238" stroke="none"/>
+    <path fill="#e5484d" d="M308 182C306 132 378 134 378 184C355 176 330 176 308 182Z"/>
+    <path fill="none" stroke="#fff" stroke-width="6" d="M324 163Q330 150 340 147M346 164Q350 152 358 150"/>
+    <path fill="none" stroke-width="7" d="M112 240H147M243 242H278"/>
+    <ellipse cx="128" cy="240" rx="19" ry="12" fill="#3f7fd0"/><ellipse cx="259" cy="242" rx="19" ry="12" fill="#3f7fd0"/>
+    <path fill="none" stroke="#fff" stroke-width="4" d="M120 240H136M251 242H267"/>
+  </g>
+</svg>

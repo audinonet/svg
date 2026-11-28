@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Carnotaurus</title>
+  <ellipse cx="195" cy="263" rx="125" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#8e2f28" d="M190 170C183 198 205 212 215 220L202 245L192 257H237L222 245L242 220C255 196 245 170 220 163Z"/>
+    <path fill="#d9cba3" d="M298 76L318 42L322 82Z"/>
+    <path fill="#5c1a22" d="M298 122L346 116L345 133Z"/>
+    <path fill="#c4483b" d="M10 170C65 175 100 130 170 128C205 126 225 115 238 92C248 72 270 65 295 68C325 72 352 82 356 100C360 113 351 118 340 118L300 122L345 132C340 148 320 152 295 148C280 165 275 200 235 210C195 220 155 205 130 190C95 188 45 190 10 170Z"/>
+    <path fill="#fff4d6" d="M268 74L274 36L296 70Z"/>
+    <path fill="#f2b39a" stroke="none" d="M292 150C278 167 271 198 235 207C210 213 185 210 168 204C215 198 254 180 272 146Z"/>
+    <path fill="none" stroke="#8e2f28" stroke-width="8" d="M90 162h1M115 148h1M140 138h1M170 137h1M200 135h1M227 120h1M135 165h1M175 163h1M210 160h1"/>
+    <path fill="#fff" stroke-width="1.5" d="M336 119l-4 8-5-7ZM321 120l-4 7-5-6ZM318 126l5-5 4 8Z"/>
+    <path fill="#c4483b" d="M145 170C138 198 162 214 172 224L160 250L150 262H195L180 250L200 224C212 198 200 170 175 163Z"/>
+    <path fill="#c4483b" d="M255 163C265 167 272 173 274 179L282 182L273 185L274 191L266 186C259 183 253 179 249 174Z"/>
+    <circle cx="293" cy="87" r="7" fill="#ffd54a"/>
+    <circle cx="295" cy="88" r="3.2" fill="#263238" stroke="none"/>
+    <path fill="none" d="M280 76L306 82"/>
+    <circle cx="345" cy="94" r="2.5" fill="#263238" stroke="none"/>
+    <path fill="#c4483b" d="M285 87A8 8 0 0 1 301 87Z"/>
+    <path fill="none" stroke-width="2" d="M286 99Q293 103 300 99"/>
+    <g transform="translate(288 181) scale(1.45) translate(-286 -181)">
+      <path fill="#fff" stroke-width="2.2" d="M276 170H300V181C300 196 276 196 276 181Z"/>
+      <path fill="none" stroke-width="2.2" d="M300 173Q312 174 299 186"/>
+      <path fill="none" stroke="#90a4ae" stroke-width="2.2" d="M283 163q-6-7 0-14M293 163q-6-7 0-14"/>
+    </g>
+    <g fill="#ffb6d0">
+      <ellipse cx="229" cy="241" rx="6" ry="15" transform="rotate(20 229 241)"/>
+      <ellipse cx="232" cy="256" rx="26" ry="13"/>
+      <ellipse cx="177" cy="239" rx="7" ry="19" transform="rotate(5 177 239)"/>
+      <ellipse cx="194" cy="241" rx="7" ry="19" transform="rotate(35 194 241)"/>
+      <ellipse cx="173" cy="258" rx="31" ry="14"/>
+    </g>
+    <g fill="#263238" stroke="none"><circle cx="183" cy="254" r="3"/><circle cx="195" cy="254" r="3"/><circle cx="246" cy="253" r="2.5"/></g>
+    <circle cx="202" cy="261" r="3.5" fill="#e5484d"/>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Dilophosaurus</title>
+  <ellipse cx="195" cy="263" rx="125" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#a98b1f" d="M185 165C178 195 200 210 210 219L198 245L188 257H233L218 245L238 218C250 193 240 165 215 158Z"/>
+    <path fill="#b8452f" d="M282 80C290 40 328 42 338 94Z"/>
+    <path fill="#8c2f39" d="M303 116L358 111L345 125Z"/>
+    <path fill="#e0bd35" d="M10 165C60 170 100 135 165 135C200 133 220 120 235 100C245 80 265 72 285 75L350 92C368 96 370 109 355 112L305 116L345 124C335 134 310 135 285 128C270 145 272 180 235 195C200 208 160 195 135 180C95 180 45 180 10 165Z"/>
+    <path fill="#e8603c" d="M258 80C262 30 312 32 326 87C305 73 280 72 258 80Z"/>
+    <g fill="#6d5410" stroke="none">
+      <circle cx="105" cy="158" r="5"/><circle cx="135" cy="150" r="7"/><circle cx="168" cy="152" r="5"/><circle cx="197" cy="147" r="7"/><circle cx="227" cy="132" r="5"/><circle cx="247" cy="111" r="4"/>
+    </g>
+    <path fill="#fff" stroke-width="1.5" d="M347 112l-4 8-5-7ZM332 114l-4 7-5-6Z"/>
+    <path fill="#e0bd35" d="M145 160C138 192 160 210 170 220L158 250L148 262H193L178 250L198 220C210 193 200 160 175 155Z"/>
+    <path fill="#e0bd35" d="M250 145C265 152 278 163 283 175L296 180L285 183L287 194L277 184C264 180 250 170 241 158Z"/>
+    <circle cx="291" cy="95" r="12" fill="#fff"/>
+    <circle cx="297" cy="92" r="4.5" fill="#263238" stroke="none"/>
+    <circle cx="351" cy="100" r="2" fill="#263238" stroke="none"/>
+    <path fill="#8e5bd0" d="M264 55L268 11L296 47Z"/>
+    <path fill="#3bb6a8" d="M308 50L336 18L336 64Z"/>
+    <circle cx="268" cy="11" r="7" fill="#ffd54a"/><circle cx="336" cy="18" r="7" fill="#ffd54a"/>
+    <path fill="none" stroke-width="12" d="M350 114L375 132Q398 146 384 157Q370 162 372 148"/>
+    <path fill="none" stroke="#f58fb4" stroke-width="7" d="M350 114L375 132Q398 146 384 157Q370 162 372 148"/>
+    <path fill="none" stroke="#e5484d" stroke-width="5" d="M40 60l8 6M120 40l-4 10M200 75l9-3"/>
+    <path fill="none" stroke="#3f7fd0" stroke-width="5" d="M75 95l-8 5M165 30l8 7M365 55l6-8"/>
+    <path fill="none" stroke="#3bb6a8" stroke-width="5" d="M95 65h9M225 25l-3 9M375 95h9"/>
+  </g>
+</svg>

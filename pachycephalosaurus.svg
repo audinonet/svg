@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Pachycephalosaurus</title>
+  <ellipse cx="195" cy="263" rx="125" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#96662f" d="M185 170C178 200 200 213 210 222L200 245L190 257H235L220 245L238 220C250 197 240 170 215 163Z"/>
+    <path fill="#c98e48" d="M15 175C60 175 100 140 165 138C200 136 225 130 240 110C242 62 308 52 320 100C340 108 356 120 363 135C368 147 355 153 340 151C320 153 305 150 292 148C285 175 270 200 230 208C190 218 150 205 125 190C90 190 50 190 15 175Z"/>
+    <path fill="#e9695c" d="M240 110C242 62 308 52 320 100C295 88 263 92 240 110Z"/>
+    <g fill="#fff4d6" stroke-width="2">
+      <circle cx="240" cy="112" r="6"/><circle cx="253" cy="102" r="6"/><circle cx="268" cy="95" r="6"/><circle cx="285" cy="92" r="6"/><circle cx="302" cy="94" r="6"/><circle cx="317" cy="101" r="6"/>
+      <circle cx="346" cy="120" r="4"/><circle cx="356" cy="128" r="3.5"/>
+    </g>
+    <path fill="#f4ddb0" stroke="none" d="M289 150C281 175 265 198 230 206C205 212 180 209 162 202C210 197 250 180 270 148Z"/>
+    <path fill="none" stroke="#96662f" stroke-width="7" d="M105 163l8 14M135 147l9 22M168 141l7 22"/>
+    <path fill="#c98e48" d="M145 170C138 200 160 215 170 225L160 250L150 262H195L180 250L198 225C210 200 200 170 175 165Z"/>
+    <path fill="#c98e48" d="M250 160C264 165 276 175 280 186L292 192L282 194L283 204L274 195C262 191 250 182 242 173Z"/>
+    <circle cx="305" cy="119" r="12" fill="#fff"/>
+    <path fill="none" stroke-width="2" d="M305 119c3-1 4 4 0 4c-6 1-7-9 0-9c9-1 10 13 0 14c-8 0-11-7-9-12"/>
+    <path fill="#f26d8d" d="M336 145C332 172 358 175 356 150Z"/>
+    <path fill="none" d="M361 142Q352 150 343 143T322 137"/>
+    <g fill="#ffe0b8">
+      <rect x="-18" y="-6" width="36" height="12" rx="6" transform="translate(274 77) rotate(35)"/>
+      <rect x="-18" y="-6" width="36" height="12" rx="6" transform="translate(274 77) rotate(-35)"/>
+    </g>
+    <ellipse cx="280" cy="40" rx="66" ry="16" fill="none" stroke="#90a4ae" stroke-dasharray="6 8"/>
+    <g fill="#ffd54a">
+      <path d="M214 24l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z"/><path d="M284 4l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z"/><path d="M345 30l5 11 12 1-9 8 3 12-11-6-11 6 3-12-9-8 12-1Z"/>
+    </g>
+  </g>
+</svg>

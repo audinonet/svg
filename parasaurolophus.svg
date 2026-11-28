@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Parasaurolophus</title>
+  <ellipse cx="200" cy="263" rx="140" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#6b4a93" d="M170 170C163 200 185 213 195 222L185 245L175 257H220L205 245L223 220C235 197 225 170 200 163ZM290 168C293 193 297 218 293 245L289 257H315L311 245C313 217 320 193 315 168Z"/>
+    <path fill="#9a70c4" d="M15 200C60 190 100 135 170 130C210 128 235 125 250 100C258 85 268 72 285 70C250 55 215 55 185 68C208 30 270 32 308 62C328 68 348 80 368 92C380 102 372 112 355 110C335 110 320 108 305 112C295 128 296 152 283 178C265 208 225 215 190 210C150 215 125 200 105 190C75 195 45 205 15 200Z"/>
+    <path fill="#f06f8f" d="M285 70C250 55 215 55 185 68C208 30 270 32 308 62Z"/>
+    <path fill="#f4c95d" d="M347 80L368 92C380 102 372 112 355 110L340 109C350 100 352 90 347 80Z"/>
+    <path fill="#e4d3f3" stroke="none" d="M302 115C292 130 292 153 280 176C263 203 228 212 192 208C175 210 160 206 148 200C205 200 255 180 283 120Z"/>
+    <path fill="none" stroke="#6b4a93" stroke-width="7" d="M100 163l10 18M128 142l10 28M160 132l8 26M195 130l6 20"/>
+    <path fill="#9a70c4" d="M135 170C128 200 150 215 160 225L150 250L140 262H185L170 250L188 225C200 200 190 170 165 165ZM250 165C253 193 260 220 256 250L252 262H278L274 250C276 222 285 193 278 165Q264 153 250 165Z"/>
+    <path fill="none" stroke-width="4" d="M304 85Q316 70 328 85"/>
+    <circle cx="332" cy="97" r="10" fill="#f58fb4" stroke="none"/>
+    <path fill="none" d="M366 104C355 103 348 101 342 99"/>
+    <path fill="#f4c542" d="M196 62L158 34C140 46 140 82 156 96L196 74Z"/>
+    <ellipse cx="153" cy="65" rx="11" ry="31" transform="rotate(-8 153 65)" fill="#8a6414"/>
+    <g fill="#263238">
+      <ellipse cx="62" cy="76" rx="10" ry="7"/><path fill="none" stroke-width="4" d="M72 76V40Q90 46 86 62"/>
+      <ellipse cx="102" cy="42" rx="9" ry="6"/><path fill="none" stroke-width="4" d="M111 42V12Q126 16 124 30"/>
+      <ellipse cx="82" cy="126" rx="8" ry="6"/><ellipse cx="112" cy="118" rx="8" ry="6"/><path fill="none" stroke-width="4" d="M90 126V98L120 90V118"/>
+    </g>
+  </g>
+</svg>

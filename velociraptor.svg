@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Velociraptor</title>
+  <ellipse cx="205" cy="263" rx="115" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#7a4326" d="M200 162C195 187 220 197 227 204L210 232L215 247L250 254V247L230 242L228 234L250 207C265 187 255 162 235 157Z"/>
+    <path fill="#e8b04b" d="M72 139L8 112L28 136L5 146L28 150L12 172L72 148Z"/>
+    <path fill="#e8b04b" d="M264 92L232 70L267 80L256 50L290 84Z"/>
+    <path fill="#8c2f39" d="M313 121L361 119L355 131Z"/>
+    <path fill="#b5653a" d="M20 140C70 139 120 135 170 138C200 138 225 125 245 105C258 85 280 80 300 88L360 105C372 108 370 118 358 120L315 122L355 130C345 140 320 140 295 135C278 150 272 185 235 195C200 205 165 190 150 175C120 160 70 150 20 140Z"/>
+    <path fill="#f3d9a4" stroke="none" d="M292 137C275 152 268 182 235 192C213 198 192 193 175 185C220 185 255 165 272 135Z"/>
+    <path fill="none" stroke="#7a4326" stroke-width="6" d="M105 142l6 8M135 141l8 18M168 142l7 20M200 140l7 16"/>
+    <path fill="#fff" stroke-width="1.5" d="M350 120l-4 7-5-6ZM336 121l-4 6-4-6Z"/>
+    <path fill="#b5653a" d="M165 170C160 195 185 205 192 212L175 240L180 255L215 262V255L195 250L193 242L215 215C230 195 220 170 200 165Z"/>
+    <path fill="#e8b04b" d="M236 148C260 156 282 168 304 186L287 185L290 200L274 190L268 205L256 190L242 196C232 180 224 160 236 148Z"/>
+    <path fill="none" d="M303 186l9 2M301 185l5 10"/>
+    <circle cx="294" cy="100" r="13" fill="#fff"/>
+    <circle cx="296" cy="100" r="3" fill="#263238" stroke="none"/>
+    <circle cx="354" cy="110" r="2" fill="#263238" stroke="none"/>
+    <path fill="#7cc7f2" d="M324 58Q337 75 327 79Q316 79 324 58ZM345 70Q354 82 347 85Q339 85 345 70Z"/>
+    <g transform="translate(12 -2)">
+      <path fill="#3f7fd0" d="M205 224H229V236L246 241Q256 244 255 255H205Z"/>
+      <path fill="none" stroke="#fff" d="M219 230h9M219 236h9"/>
+      <circle cx="215" cy="261" r="7" fill="#ffd54a"/><circle cx="245" cy="261" r="7" fill="#ffd54a"/>
+    </g>
+    <path fill="#e5484d" d="M170 231H196V245L213 249Q224 252 223 263H170Z"/>
+    <path fill="none" stroke="#fff" d="M185 237h10M185 244h10"/>
+    <circle cx="180" cy="270" r="7" fill="#ffd54a"/><circle cx="212" cy="270" r="7" fill="#ffd54a"/>
+    <path fill="none" stroke="#90a4ae" stroke-width="5" d="M25 190H95M45 212H130M15 234H75M60 255H140"/>
+  </g>
+</svg>

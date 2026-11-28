@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Triceratops</title>
+  <ellipse cx="200" cy="263" rx="140" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#b8662c" d="M128 190C123 213 131 232 129 257H163C163 237 173 218 168 193ZM246 190C243 213 251 234 249 257H283C283 234 293 213 286 190Z"/>
+    <path fill="#e08a45" d="M25 205C60 195 75 140 150 128C210 118 260 140 280 160V212C250 237 150 242 110 222C80 217 50 220 25 205Z"/>
+    <path fill="#e08a45" d="M95 185C88 213 98 235 96 262H132C132 240 144 218 138 188ZM213 188C210 213 220 238 218 262H254C254 238 266 213 256 188Z"/>
+    <path fill="none" stroke="#fff" stroke-width="4" d="M104 258h2M115 258h2M125 258h2M226 258h2M237 258h2M247 258h2"/>
+    <path fill="#d9cba3" d="M284 132C292 100 315 76 348 64C332 90 320 112 310 138Z"/>
+    <path fill="#c4533a" d="M262 190C215 175 205 100 252 78C298 58 342 95 328 148Z"/>
+    <g fill="#f3e3b5" stroke-width="2">
+      <circle cx="226" cy="145" r="6"/><circle cx="225" cy="119" r="6"/><circle cx="236" cy="95" r="6"/>
+      <circle cx="257" cy="78" r="6"/><circle cx="283" cy="73" r="6"/><circle cx="308" cy="83" r="6"/><circle cx="325" cy="104" r="6"/>
+    </g>
+    <path fill="#e08a45" d="M260 140C285 117 320 125 340 150C355 165 377 175 378 195C372 197 368 200 365 208C350 202 335 207 315 216C288 224 260 205 258 175Z"/>
+    <path fill="#f0c75e" d="M352 171C367 178 378 184 378 195C372 197 368 200 365 208C359 200 350 196 343 196Z"/>
+    <path fill="#fff4d6" d="M290 140C305 108 332 86 372 76C351 101 336 122 322 146ZM343 162L362 135L364 174Z"/>
+    <circle cx="308" cy="162" r="13" fill="#fff"/>
+    <circle cx="316" cy="163" r="5" fill="#263238" stroke="none"/>
+    <path fill="#f26d8d" d="M322 204C316 236 348 242 348 205Z"/>
+    <path fill="none" d="M334 209V224M360 200C345 193 328 196 313 203"/>
+    <g fill="none">
+      <g transform="translate(328 116) rotate(-45)"><ellipse rx="7" ry="20" stroke-width="12"/><ellipse rx="7" ry="20" stroke="#f58fb4" stroke-width="7"/></g>
+      <g transform="translate(343 101) rotate(-45)"><ellipse rx="6" ry="17" stroke-width="12"/><ellipse rx="6" ry="17" stroke="#5ec8c0" stroke-width="7"/></g>
+      <g transform="translate(356 89) rotate(-45)"><ellipse rx="5" ry="13" stroke-width="11"/><ellipse rx="5" ry="13" stroke="#ffd54a" stroke-width="6"/></g>
+    </g>
+    <path fill="none" stroke="#b8662c" stroke-width="7" d="M105 160h1M135 148h1M170 142h1M130 175h1"/>
+  </g>
+</svg>

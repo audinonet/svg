@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Brachiosaurus</title>
+  <ellipse cx="190" cy="263" rx="135" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#3f6fa8" d="M135 190C130 213 142 232 138 257H168C168 237 180 213 175 190ZM266 175C263 207 274 232 271 257H301C301 232 316 200 309 170Z"/>
+    <path fill="#5b93d1" d="M20 235C60 225 80 165 150 160C190 155 215 165 235 150C265 125 272 80 288 45C298 20 322 14 338 24C352 28 372 38 372 50C372 62 360 65 348 64C335 66 325 62 318 70C305 110 312 160 288 200C270 228 230 225 190 222C150 225 120 212 100 215C70 228 40 242 20 235Z"/>
+    <path fill="#5b93d1" d="M105 190C98 215 112 237 108 262H141C141 240 155 215 147 188ZM233 180C230 210 243 235 240 262H272C272 235 290 205 280 175Z"/>
+    <g fill="#3f6fa8" stroke="none">
+      <circle cx="140" cy="177" r="8"/><circle cx="175" cy="188" r="6"/><circle cx="210" cy="175" r="9"/><circle cx="257" cy="150" r="6"/><circle cx="276" cy="115" r="5"/><circle cx="290" cy="85" r="4"/>
+    </g>
+    <path fill="none" stroke="#fff" stroke-width="4" d="M117 257h2M130 257h2M249 257h2M261 257h2"/>
+    <circle cx="332" cy="39" r="10" fill="#fff"/>
+    <circle cx="337" cy="41" r="4" fill="#263238" stroke="none"/>
+    <path fill="none" d="M369 52Q354 68 336 55"/>
+    <circle cx="361" cy="42" r="2" fill="#263238" stroke="none"/>
+    <path fill="#37474f" d="M314 22L318 2L342 6L340 25ZM304 20L350 28"/>
+    <path fill="none" stroke="#e5484d" stroke-width="5" d="M317 17L340 21"/>
+    <g transform="translate(299 73) rotate(18)"><path fill="#e5484d" d="M0 0L-21-12V12ZM0 0L21-12V12Z"/><circle r="5" fill="#e5484d"/></g>
+    <g transform="translate(293 105) rotate(8)"><path fill="#ffd54a" d="M0 0L-21-12V12ZM0 0L21-12V12Z"/><circle r="5" fill="#ffd54a"/></g>
+    <g transform="translate(287 137) rotate(14)"><path fill="#f58fb4" d="M0 0L-21-12V12ZM0 0L21-12V12Z"/><circle r="5" fill="#f58fb4"/></g>
+  </g>
+</svg>

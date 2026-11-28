@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <title>Spinosaurus</title>
+  <ellipse cx="200" cy="263" rx="135" ry="8" fill="#000" opacity=".12"/>
+  <g stroke="#263238" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <path fill="#2f6472" d="M185 175C180 200 200 213 208 221L198 245L190 257H232L218 245L235 221C246 200 238 175 215 170Z"/>
+    <path fill="#e4603f" d="M105 165C105 85 150 40 195 45C245 52 265 100 258 152Z"/>
+    <path fill="none" stroke="#f6a04d" stroke-width="5" d="M127 140L125 97M150 140L150 68M177 139L180 55M204 139L211 62M229 137L237 87"/>
+    <path fill="#8c2f39" d="M318 132L380 129L375 141Z"/>
+    <path fill="#478c9c" d="M12 185C55 190 90 145 150 138C190 132 230 145 255 122C268 102 285 92 305 100C322 108 345 115 385 118C394 122 389 131 378 130L320 132L375 140C365 150 340 150 310 145C290 160 285 195 245 210C200 225 150 210 125 195C90 195 45 205 12 185Z"/>
+    <path fill="#cfe6d8" stroke="none" d="M307 147C288 163 280 195 243 208C215 217 188 213 165 206C220 203 262 180 287 143Z"/>
+    <path fill="#fff" stroke-width="1.5" d="M374 130l-4 8-5-7ZM359 131l-4 7-5-7ZM344 131l-4 7-4-6ZM340 135l4 7 5-6Z"/>
+    <path fill="#478c9c" d="M145 180C140 205 160 218 168 226L158 250L150 262H192L178 250L195 226C206 205 198 180 175 175Z"/>
+    <path fill="#478c9c" d="M255 172C272 182 282 198 283 213L297 221L283 222L287 235L274 224C264 213 252 202 243 191Z"/>
+    <path fill="none" stroke="#263238" stroke-width="6" d="M290 114L262 130"/>
+    <circle cx="304" cy="113" r="15" fill="#c9f1ff" stroke="#e5484d" stroke-width="6"/>
+    <circle cx="308" cy="115" r="5" fill="#263238" stroke="none"/>
+    <circle cx="376" cy="122" r="2" fill="#263238" stroke="none"/>
+    <path fill="#ffd54a" d="M135 172C140 212 230 212 250 168L276 176C262 240 124 244 112 176Z"/>
+    <path fill="none" stroke="#e5484d" stroke-width="9" d="M146 200L136 218M188 206V224M231 195L245 211"/>
+    <circle cx="116" cy="162" r="21" fill="#ffd54a"/>
+    <path fill="#f28c28" d="M97 161Q70 160 72 170Q82 180 100 173Z"/>
+    <circle cx="110" cy="155" r="4" fill="#263238" stroke="none"/>
+  </g>
+</svg>
